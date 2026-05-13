@@ -1,3 +1,13 @@
+# Temp Vite Images
+
+## Live Demo 🚀
+
+https://tempviterahul26.netlify.app/
+
+## GitHub Repository
+
+https://github.com/Rahul202408/Temp-Vite-Images
+
 ## Figma URL
 
 [Unsplash Images](https://www.figma.com/file/O2MaAAlr4nznh7m53azatL/Unsplash-images?node-id=0%3A1&t=cYDOCgqOs9IX2If0-1)
